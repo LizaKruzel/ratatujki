@@ -65,6 +65,23 @@ section[id] { scroll-margin-top: 20px; }
   position: relative;
   background-color: #0c0806;
   isolation: isolate;
+  overflow: clip;
+}
+.hero-photo {
+  position: absolute;
+  z-index: -2;
+  inset: clamp(-2.2rem, -2vw, 0rem) auto auto 0;
+  width: min(65vw, 1050px);
+  aspect-ratio: 865 / 550;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, #000 78%, transparent);
+}
+.hero-photo img {
+  /* Frame the rat and hand within the original photograph in the logo. */
+  width: 151.68%;
+  max-width: none;
+  height: auto;
+  transform: translate(-15.625%, -11.51%);
 }
 .hero::before { content: ""; z-index: -1; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 38%, #0c080629 52%, #0c080682 78%, #0c08066e), linear-gradient(0deg, #140c0750, transparent 27%); }
 .hero-layout { min-height: clamp(475px, 34vw, 610px); display: grid; grid-template-columns: 54% 46%; align-items: center; padding: 91px 0 66px; }
@@ -150,8 +167,8 @@ dialog::backdrop { background: #050302de; }
   .menu { order: 4; width: 100%; flex-wrap: wrap; padding-bottom: .45rem; gap: .2rem; }
   .menu a { font-size: .96rem; padding: .33rem .56rem; }
   .menu.is-enhanced:not(.is-open) { display: none; }
-  .hero { background-position: 31% top; background-size: auto clamp(235px, 65vw, 370px); }
-  .hero::before { background: linear-gradient(0deg, #100b08 0%, #100b08 44%, #100b0800 76%); }
+  .hero-photo { inset: 0 0 auto; width: min(100%, 560px); margin-inline: auto; mask-image: linear-gradient(#000 73%, transparent); }
+  .hero::before { background: none; }
   .hero-layout { display: flex; align-items: flex-end; justify-content: center; min-height: auto; padding: clamp(173px, 48vw, 320px) 0 55px; }
   .hero-brand h1 { font-size: clamp(4.15rem, 17vw, 7rem); }
   .hero-brand .paw { font-size: 2rem; }
