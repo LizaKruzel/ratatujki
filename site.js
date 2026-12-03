@@ -1,3 +1,21 @@
+const introScreen = document.querySelector('#intro-screen');
+if (typeof introScreen.showModal === 'function') {
+  const introLogo = introScreen.querySelector('img');
+  introLogo.src = document.querySelector('.hero-photo img').src;
+  introScreen.showModal();
+
+  const closeIntro = () => introScreen.close();
+  let introTimer = window.setTimeout(closeIntro, 5000);
+  introScreen.addEventListener('close', () => window.clearTimeout(introTimer), { once: true });
+  introScreen.querySelector('button').addEventListener('click', closeIntro);
+  introLogo.decode().then(() => {
+    if (introScreen.open) {
+      window.clearTimeout(introTimer);
+      introTimer = window.setTimeout(closeIntro, 2500);
+    }
+  }, closeIntro);
+}
+
 const menuToggle = document.querySelector('.menu-toggle');
 const menu = document.querySelector('#menu');
 const menuLinks = Array.from(menu.querySelectorAll('a'));

@@ -151,6 +151,27 @@ dialog::backdrop { background: #050302de; }
 .dialog-controls { display: flex; align-items: center; justify-content: space-between; gap: .45rem; padding: .75rem; }
 .dialog-controls .button { min-height: 40px; }
 
+.intro-screen[open] {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  justify-items: center;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  padding: clamp(1rem, 3vw, 2rem);
+  overflow: auto;
+  border: 0;
+  border-radius: 0;
+  background: #080604;
+}
+.intro-screen img { width: min(100%, 680px); height: 100%; object-fit: contain; }
+.intro-screen .button { min-width: 6rem; }
+
 @media (max-width: 1050px) {
   .gallery-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .gallery-action { grid-column: 1 / -1; justify-self: center; margin-top: .2rem; }
