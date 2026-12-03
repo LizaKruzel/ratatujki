@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b08">
+  <meta name="description" content="Ratatujki – domowa hodowla szczurów ozdobnych. Poznaj nas, zobacz galerię i dowiedz się więcej o opiece nad maluchami.">
+  <title>Ratatujki | Domowa hodowla szczurów ozdobnych</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="heart" viewBox="0 0 32 32"><path d="M16 28 5 17C-3 9 8 0 16 10c8-10 19-1 11 7Z"/></symbol>
+    <symbol id="paw" viewBox="0 0 32 32"><ellipse cx="6" cy="12" rx="3" ry="5" transform="rotate(-23 6 12)"/><ellipse cx="12" cy="7" rx="3" ry="5" transform="rotate(-9 12 7)"/><ellipse cx="20" cy="7" rx="3" ry="5" transform="rotate(9 20 7)"/><ellipse cx="26" cy="12" rx="3" ry="5" transform="rotate(23 26 12)"/><path d="M8 23c0-4 5-9 8-9s8 5 8 9c0 3-2 5-5 4-2-1-4-1-6 0-3 1-5-1-5-4Z"/></symbol>
+    <symbol id="rat" viewBox="0 0 64 48"><path d="M25 42C12 48 3 43 4 32c1-10 8-20 20-23 4-1 6-2 7-5 4-4 11-2 11 3 7 0 11 3 13 6l7 5c-1 3-5 5-10 6-7 2-12 5-11 10 1 4 5 5 10 5M49 13h.1M55 17l8-2m-8 6 8 2"/></symbol>
+    <symbol id="health" viewBox="0 0 48 48"><path d="M24 43 8 28C-4 15 13 3 24 16 35 3 52 15 40 28Z"/><path d="M24 22v12m-6-6h12"/></symbol>
+    <symbol id="social" viewBox="0 0 48 48"><path d="M24 18 18 12c-5-5 2-10 6-5 4-5 11 0 6 5ZM3 40c1-7 5-11 11-12 0-4 5-5 7-2 4 0 7 2 8 5l-6 3M25 44c0-6 4-11 10-12 0-4 5-5 7-2 3 0 5 2 6 4M14 30h.1m23 4h.1"/></symbol>
+    <symbol id="notes" viewBox="0 0 48 48"><path d="M16 8H9a4 4 0 0 0-4 4v30a4 4 0 0 0 4 4h30a4 4 0 0 0 4-4V12a4 4 0 0 0-4-4h-7M15 12V6h5V3h8v3h5v6ZM13 23l3 3 5-7m-8 16 3 3 5-7m5-7h9m-9 12h9"/></symbol>
+    <symbol id="picture" viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="22" rx="3"/><circle cx="11" cy="12" r="2"/><path d="m3 23 8-7 5 4 6-7 7 7"/></symbol>
+  </svg>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="masthead" id="start">
+    <div class="shell nav-frame">
+      <a class="brand" href="#start" aria-label="Ratatujki, strona główna">
+        <svg class="icon rat-mark" viewBox="0 0 64 48" aria-hidden="true"><use href="#rat"></use></svg>
+        <span>Ratatujki</span><svg class="paw" viewBox="0 0 32 32" aria-hidden="true"><use href="#paw"></use></svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+      <nav class="menu" id="menu" aria-label="Główna nawigacja">
+        <a href="#start" aria-current="location">Strona główna</a><a href="#hodowla">O hodowli</a><a href="#maluchy">Maluchy</a><a href="#galeria">Galeria</a><a href="#kontakt">Kontakt</a>
+      </nav>
+      <a class="nav-heart" href="#kontakt" aria-label="Przejdź do kontaktu"><svg class="icon" aria-hidden="true"><use href="#heart"></use></svg></a>
+    </div>
+  </header>
+  <main id="tresc">
+    <section class="hero" aria-labelledby="tytul">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <div class="hero-brand">
+            <h1 id="tytul">Ratatujki</h1>
+            <svg class="paw" aria-hidden="true"><use href="#paw"></use></svg>
+          </div>
+          <div class="brand-flourish" aria-hidden="true"><svg viewBox="0 0 370 65" preserveAspectRatio="none"><path d="M3 52C59 15 90 23 138 43c72 29 164 5 228-40"/><path d="M145 42c-34-33-4-45 0-26 8-19 35-5 0 26Z"/></svg></div>
+          <p>Domowa hodowla szczurów pełna troski,<br class="desktop-break"> ciepła i serca</p>
+          <div class="ornament" aria-hidden="true"><svg class="icon"><use href="#heart"></use></svg></div>
+          <div class="actions">
+            <a class="button button-gold" href="#hodowla"><svg class="paw" aria-hidden="true"><use href="#paw"></use></svg>Poznaj hodowlę</a>
+            <a class="button button-outline" href="#maluchy"><svg class="icon" aria-hidden="true"><use href="#heart"></use></svg>Zobacz maluchy</a>
+          </div>
+        </div>
+      </div>
+      <svg class="hero-edge" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="edge-gold"><stop stop-color="#694118"/><stop offset=".18" stop-color="#ffd47a"/><stop offset=".45" stop-color="#fff5c3"/><stop offset=".72" stop-color="#ac6b25"/><stop offset=".86" stop-color="#ffdc8a"/><stop offset="1" stop-color="#563212"/></linearGradient></defs><path d="M-1 12C267 102 253 12 700 6c420-5 443 94 742 6v55H-1Z" fill="#100b08" stroke="url(#edge-gold)" stroke-width="2"/></svg>
+    </section>
+
+    <section class="welcome shell" id="hodowla" aria-labelledby="welcome-title">
+      <h2 id="welcome-title"><svg class="paw" aria-hidden="true"><use href="#paw"></use></svg>Witaj w Ratatujkach!<svg class="paw" aria-hidden="true"><use href="#paw"></use></svg></h2>
+      <p class="intro">Prowadzimy domową hodowlę szczurów ozdobnych. Dbamy o zdrowie i dobre warunki życia naszych szczurków, a maluchy przyzwyczajamy do kontaktu z człowiekiem.</p>
+      <div class="values">
+        <article class="value"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#health"></use></svg><div><h3>Zdrowie i dobrostan</h3><p>Dbamy o profilaktykę, prawidłowy rozwój i dobre warunki życia naszych szczurków.</p></div></article>
+        <article class="value"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#social"></use></svg><div><h3>Socjalizacja od początku</h3><p>Maluchy dorastają w domu i od początku oswajają się z naszą obecnością i codziennymi odgłosami.</p></div></article>
+        <article class="value"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#notes"></use></svg><div><h3>Informacje i wsparcie</h3><p>Opowiemy Ci o maluszku, jego żywieniu i opiece nad nim. Po odbiorze też możesz się do nas odezwać.</p></div></article>
+      </div>
+    </section>
+
+    <section class="gallery shell" id="galeria" aria-labelledby="gallery-title">
+      <h2 class="section-title" id="gallery-title">Galeria Ratatujków</h2>
+      <div class="gallery-grid">
+        <a class="gallery-photo" href="assets/galeria-1.jpg"><img src="assets/galeria-1.jpg" width="400" height="260" alt="Dwa śpiące szczurki na jasnym kocu" loading="lazy"></a>
+        <a class="gallery-photo" href="assets/galeria-2.jpg"><img src="assets/galeria-2.jpg" width="400" height="260" alt="Czarno-biały szczurek z łapkami na brzegu koca" loading="lazy"></a>
+        <a class="gallery-photo" href="assets/galeria-3.jpg"><img src="assets/galeria-3.jpg" width="400" height="260" alt="Szare szczurki odpoczywające przytulone do siebie" loading="lazy"></a>
+        <a class="gallery-photo" href="assets/galeria-4.jpg"><img src="assets/galeria-4.jpg" width="400" height="260" alt="Jasny szczurek wśród różowych kwiatów" loading="lazy"></a>
+        <div class="gallery-action" hidden><svg class="gallery-flourish" viewBox="0 0 160 60" aria-hidden="true"><path d="M2 49c65-63 81 21 135-32 19-24-9-24-10-10-7-16-26-8-16 12 9 20 25 36 45 39"/></svg><button class="button button-outline" type="button" id="gallery-open"><svg class="icon" aria-hidden="true"><use href="#picture"></use></svg>Zobacz galerię</button></div>
+      </div>
+      <p class="gallery-note">Zdjęcia w galerii mają charakter ilustracyjny.</p>
+    </section>
+
+    <div class="shell details">
+      <section id="maluchy" class="info-panel" aria-labelledby="young-title">
+        <h2 id="young-title">Maluchy</h2>
+        <p>Tu pojawią się aktualności o miotach. Jeśli masz pytania o nasze szczurki lub przygotowanie domu, odezwij się do nas.</p>
+        <a class="button button-outline" href="#kontakt">Przejdź do kontaktu</a>
+      </section>
+      <section id="kontakt" class="info-panel" aria-labelledby="contact-title">
+        <h2 id="contact-title">Kontakt</h2>
+        <p>Dane kontaktowe pojawią się tutaj wkrótce.</p>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="shell footer-row">
+      <a class="brand footer-brand" href="#start" aria-label="Ratatujki, na górę strony"><svg class="icon rat-mark" viewBox="0 0 64 48" aria-hidden="true"><use href="#rat"></use></svg><span>Ratatujki</span></a>
+      <p>Domowa hodowla szczurów ozdobnych</p>
+      <nav aria-label="Nawigacja w stopce"><a href="#start">Strona główna</a><a href="#hodowla">O hodowli</a><a href="#maluchy">Maluchy</a><a href="#galeria">Galeria</a><a href="#kontakt">Kontakt</a></nav>
+    </div>
+  </footer>
+  <dialog id="gallery-dialog" aria-label="Zdjęcia szczurków">
+    <div class="dialog-body">
+      <button class="dialog-close" type="button" aria-label="Zamknij galerię" autofocus>×</button>
+      <img id="gallery-large" alt="">
+      <div class="dialog-controls"><button class="button button-outline" type="button" id="gallery-prev">Poprzednie</button><span id="gallery-count" aria-live="polite"></span><button class="button button-outline" type="button" id="gallery-next">Następne</button></div>
+    </div>
+  </dialog>
+</body>
+</html>
