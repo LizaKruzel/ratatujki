@@ -11,7 +11,17 @@ if (typeof introScreen.showModal === 'function') {
   introLogo.decode().then(() => {
     if (introScreen.open) {
       window.clearTimeout(introTimer);
-      introTimer = window.setTimeout(closeIntro, 2500);
+      introTimer = window.setTimeout(() => {
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches || typeof introScreen.animate !== 'function') {
+          closeIntro();
+          return;
+        }
+        introScreen.animate([{ opacity: 1 }, { opacity: 0 }], {
+          duration: 650,
+          easing: 'ease-out',
+          fill: 'forwards'
+        }).finished.then(closeIntro, closeIntro);
+      }, 2250);
     }
   }, closeIntro);
 }
@@ -19,7 +29,7 @@ if (typeof introScreen.showModal === 'function') {
 const menuToggle = document.querySelector('.menu-toggle');
 const menu = document.querySelector('#menu');
 const menuLinks = Array.from(menu.querySelectorAll('a'));
-const compactNavigation = matchMedia('(max-width: 760px)');
+const compactNavigation = matchMedia('(max-width: 850px)');
 
 function closeMenu() {
   menu.classList.remove('is-open');
